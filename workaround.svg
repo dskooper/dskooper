@@ -1,20 +1,17 @@
 <svg fill="none" viewBox="0 0 700 800" width="700" height="800" xmlns="http://www.w3.org/2000/svg">
   <foreignObject width="100%" height="100%">
     <div xmlns="http://www.w3.org/1999/xhtml">
-      <style>
-        div { color: red; }
-      </style>
       <div>
         <div id="image"><img width=96 src="https://github.com/dskooper.png" /></div>
         Hey there! My name is <b>kooper</b> and I am a 20 year old student studying Computer Science. <br>
         I am in love with vintage software/hardware and enjoy messing around with them. <br>
         <small><i>Could you tell I am autistic?</i></small>
-        <hr>
+        <hr />
 
-        Personal links: <a href="">site</a> <a href="">my files</a> <a href="">blog</a> <br>
+        Personal links: <a href="">site</a> <a href="">my files</a> <a href="">blog</a> <br />
         Visit my site please <mono>;_;</mono>
       
-        <hr>
+        <hr />
         <div id="list">
           <h3>Stuff I've worked on or am part of</h3>
           <ul>
@@ -25,7 +22,7 @@
             <li><a href="//chirppp.ing">Chirp!</a>: a social media platform that replicates Twitter's 1.x API</li>
           </ul>
         </div>
-        <hr>
+        <hr />
         <div id="list">
           <h3>Stuff I think are cool</h3>
           <ul>
@@ -39,7 +36,7 @@
             <li><a href="//tcrf.net">The Cutting Room Floor</a>: a wiki for all (gaming) things unused</li>
           </ul>
         </div>
-        <hr>
+        <hr />
         <div id="list">
           <h3>People I think are cool</h3>
           <ul>
