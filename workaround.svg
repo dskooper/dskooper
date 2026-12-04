@@ -5,7 +5,55 @@
         div { color: red; }
       </style>
       <div>
-        Hello, world!
+        <div id="image"><img width=96 src="https://github.com/dskooper.png" /></div>
+        Hey there! My name is <b>kooper</b> and I am a 20 year old student studying Computer Science. <br>
+        I am in love with vintage software/hardware and enjoy messing around with them. <br>
+        <small><i>Could you tell I am autistic?</i></small>
+        <hr>
+
+        Personal links: <a href="">site</a> <a href="">my files</a> <a href="">blog</a> <br>
+        Visit my site please <mono>;_;</mono>
+      
+        <hr>
+        <div id="list">
+          <h3>Stuff I've worked on or am part of</h3>
+          <ul>
+            <li><a href="//crosstalk.im">CrossTalk</a>: a revival service for MSN/WLM, AIM, Yahoo! and more</li>
+            <li><a href="//git.thesillysociety.net/kooper/systemk">SystemK</a>: a hobby Unix-like operating system written in pure C</li>
+            <li><a href="#">TigerTransport</a>: a modern SSL+TLS solution for Mac OS X Tiger</li>
+            <li><a href="//github.com/dskooper/pymsdk">pymsdk</a>: a Python library for interacting with MSNP servers.</li>
+            <li><a href="//chirppp.ing">Chirp!</a>: a social media platform that replicates Twitter's 1.x API</li>
+          </ul>
+        </div>
+        <hr>
+        <div id="list">
+          <h3>Stuff I think are cool</h3>
+          <ul>
+            <li><a href="//NetBSD.org">NetBSD</a>: my favourite and preferred BSD distribution</li>
+            <li><a href="//www.haiku-os.org">Haiku</a>: my favourite non-standard operating system</li>
+            <li><a href="//windowmaker.org">Window Maker</a>: my favourite X11 window manager (just above IceWM)</li>
+            <li><a href="//cobalt.canine.tools">Cobalt</a>: a really fucking good media downloader (i use the canine instance)</li>
+            <li><a href="//catbox.moe">Catbox</a>: a really fucking good file hoster ("permanent" and/or temporary)</li>
+            <li><a href="//revontulet.org">Revontulet</a>: a really fucking good image hoster that is HTTP friendly</li>
+            <li><a href="//webtv.zone">WebTV Redialed</a>: a neat revival of the WebTV service</li>
+            <li><a href="//tcrf.net">The Cutting Room Floor</a>: a wiki for all (gaming) things unused</li>
+          </ul>
+        </div>
+        <hr>
+        <div id="list">
+          <h3>People I think are cool</h3>
+          <ul>
+            <li><a href="//pressanyk3y.com">anyk3y</a>: silly cybersec nerd, <a href="//pico.church">Raspberry Pi Pico enthusiast</a></li>
+            <li><a href="//rynizx.xyz">ryni</a>: niko oneshot</li>
+            <li><a href="//leefymoons-room.net">leefymoon</a>: professional explosive</li>
+            <li><a href="//preloading.dev">preloading</a>: canadian legacy ios developer (eta wen tubereplacer update!!1)</li>
+            <li><a href="//deadcoffee.net">europa</a>: Sun Microsystems fanatic (real)</li>
+            <li><a href="//retrosite.org">jarhead</a>: John Redialed (also, John <a href="//gdsk.retrosite.org/">Google Desktop</a>)</li>
+            <li><a href="//hiden.cc">hiden</a>: Jane CrossTalk</li>
+            <li><a href="//ultra0.xyz">ultra0</a>: resident shadow the hedgehog fan</li>
+            <li><a href="#">fizzy</a>: power mac g4 twin</li>
+          </ul>
+        </div>
       </div>
     </div>
   </foreignObject>
