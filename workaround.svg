@@ -8,7 +8,7 @@
         }
         
         * {
-          font-family: "Mona";
+          font-family: "Mona", sans-serif;
         }
         
         small {
@@ -44,12 +44,8 @@
         
       </style>
       <div class="main">
-        <!--
-        <div class="image">
-          <img width="96" alt="" src="https://github.com/dskooper.png" />
-        </div>
-        -->
-        Hey there! My name is <b>kooper</b> and I am a 20 year old student studying Computer Science. <br />
+        <br />
+        Hey there! My name is <b>kooper</b> and I'm a 20 year old Computer Science student. <br />
         I am in love with vintage software/hardware and enjoy messing around with them. <br />
         <small><i>Could you tell I am autistic?</i></small>
         <hr />
